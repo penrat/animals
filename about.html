@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <div id="product-container"></div>
+    <script>
+        const products = [
+            { name: "Product 1", price: 100, stock: 10 },
+            { name: "Product 2", price: 200, stock: 5 },
+            { name: "Product 3", price: 150, stock: 0 },
+        ];
+
+        products.forEach(product => {
+            const productDiv = document.createElement("div");
+            productDiv.innerHTML = `
+                    <h2>${product.name}</h2>
+                    <p>Price: $${product.price}</p>
+                    <p>Stock: ${product.stock}</p>
+                `;
+            document.getElementById("product-container").appendChild(productDiv);
+            if (product.stock === 0) {
+                const stockMessage = document.createElement("p");
+                stockMessage.innerText = "สินค้าหมด";
+                stockMessage.style.color = "red";
+                productDiv.appendChild(stockMessage);
+            }
+        });
+    </script> -->
+    <!-- <div id="gallery">
+        <img src="" id="main-image" alt="">
+    </div>
+    <script>
+        const imageUrls = [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUl6GC8c--dOZeWTEmgJ7anmK2C8t2d4Q0tA&s",
+            "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.voathai.com%2Fa%2Fmonkey-selfie%2F3136368.html&psig=AOvVaw3DnRh8MT2CGohnTzsxoRFt&ust=1754369309804000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLjKg5Wt8I4DFQAAAAAdAAAAABBe",
+            "https://www.google.com/url?sa=i&url=https%3A%2F%2Fth.lovepik.com%2Fimage-401129548%2Fstick-figure-small-character-refill-cartoon-expression-pack.html&psig=AOvVaw3DnRh8MT2CGohnTzsxoRFt&ust=1754369309804000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLjKg5Wt8I4DFQAAAAAdAAAAABAW"
+        ];
+
+        const gallery = document.getElementById("gallery");
+        const mainImage = document.getElementById("main-image");
+
+        imageUrls.forEach((url, index) => {
+            const img = document.createElement("img");
+            img.src = url;
+            img.alt = `Image ${index + 1}`;
+            img.style.width = "100px";
+            img.style.cursor = "pointer";
+            img.addEventListener("click", () => {
+            mainImage.src = img.src;
+            mainImage.alt = img.alt;
+            });
+
+            gallery.appendChild(img);
+        });
+    </script> -->
+
+    <div id="user-profile">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTphH8Id_yRMpf3WQnd4DLyJjicy9vyD2lCGg&s" alt="">
+        <div id="guesst-message">
+            <h1>ดีจ้า</h1>
+
+        </div>    
+    </div>
+    <script>
+        const isLoggedIn = true;
+
+        const userProfile = document.getElementById("user-profile");
+        const guestMessage = document.getElementById("guesst-message");
+
+        if (isLoggedIn) {
+            userProfile.style.display = "block";
+            guestMessage.style.display = "none";
+        } else {
+            userProfile.style.display = "none";
+            guestMessage.style.display = "block";
+        }
+    </script>
+</body>
+
+</html>
